@@ -3,7 +3,7 @@
 **Real-Time Data Analytics for IoT** · Graduate Course · Module 1 Assignment
 **Scope:** MQTT (Task 1) · CoAP (Task 2) · Packet Capture (Task 4) · Report (Task 5)
 
-**Student:** Emmanuel Omole · 101004432
+**Student:** Adegboye Emmanuel · 101038549
 
 ---
 
